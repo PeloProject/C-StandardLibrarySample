@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="C-StandardLibrarySample/C-StandardLibrarySample.vcxproj" Id="30a429aa-c345-484f-9c1c-e5cd73ea1f3a" />
+</Solution>
